@@ -156,5 +156,33 @@
     "source_url": "https://boldscience.org/measuring-the-tides-of-talk/",
     "theme": "晚餐桌開話題",
     "note": "發文 API 回 403（code 4／2207051），但貼文實際已發出；Graph API 回查確認"
+  },
+  {
+    "date": "2026-11-28",
+    "slug": "pretend",
+    "tier": "3–8 歲",
+    "topic": "週末在家假裝遊戲",
+    "format": "reel",
+    "ig_media_id": "18121313759050570",
+    "slot": "六 09:30（漏發，11/29 12:30 補發）",
+    "posted_at": "2026-11-29 12:30",
+    "video": "reel-music",
+    "source_url": "https://boldscience.org/does-pretend-play-support-young-childrens-mental-health/",
+    "theme": "週末 10 分鐘在家小遊戲（假裝遊戲）",
+    "note": "排程沒發出，11/29 中午手動補發"
+  },
+  {
+    "date": "2026-11-29",
+    "slug": "calm",
+    "tier": "3–12 歲",
+    "topic": "親子一起放鬆",
+    "format": "reel",
+    "ig_media_id": "18134007952693663",
+    "slot": "日 09:30（漏發，12:31 補發）",
+    "posted_at": "2026-11-29 12:31",
+    "video": "reel-music",
+    "source_url": "https://www.additudemag.com/mindfulness-for-kids-adhd/",
+    "theme": "無聊的好處、親子一起放鬆",
+    "note": "排程沒發出，11/29 中午手動補發"
   }
 ]
