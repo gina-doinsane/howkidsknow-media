@@ -1,0 +1,74 @@
+{
+ "badge": "3–12 歲",
+ "hook": [
+  "週末在家，",
+  "一副撲克牌就能玩"
+ ],
+ "hook_mark": "撲克牌",
+ "hook_sub": "3 個不用買教具的小桌遊",
+ "hook_scene": "hook_props",
+ "hook_scene_args": {
+  "props": [
+   "cards",
+   {
+    "type": "bubble",
+    "text": "換你"
+   },
+   "dice"
+  ]
+ },
+ "games": [
+  {
+   "name": "翻牌配對",
+   "how": [
+    "牌蓋起來，輪流翻兩張，",
+    "一樣的圖案得一分。"
+   ],
+   "skill": "練習記憶和等待輪流",
+   "scene": "memory_cards",
+   "scene_args": {}
+  },
+  {
+   "name": "丟骰子走格子",
+   "how": [
+    "丟到幾點，",
+    "棋子就走幾步。"
+   ],
+   "skill": "練習數數和等待輪流",
+   "scene": "mascot_idle",
+   "scene_args": {
+    "symbol": "6"
+   }
+  },
+  {
+   "name": "湊數字",
+   "how": [
+    "兩張牌加起來，",
+    "湊到指定數字就收走。"
+   ],
+   "skill": "練習記憶和心算",
+   "scene": "mascot_idle",
+   "scene_args": {
+    "symbol": "＋"
+   }
+  }
+ ],
+ "credit": "整理自 BOLD",
+ "cta": [
+  "收藏起來，",
+  "這個週末玩"
+ ],
+ "cta_sub": "每天一則 1 分鐘教養筆記",
+ "cta_box": [
+  "點主頁連結加入官方 LINE",
+  "可以先免費試閱"
+ ],
+ "wordmark": "好奇腦 How Kids Know",
+ "durations": [
+  3.4,
+  5.2,
+  5.2,
+  5.2,
+  5.6
+ ]
+}

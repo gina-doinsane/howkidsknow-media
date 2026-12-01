@@ -1,0 +1,76 @@
+{
+ "badge": "3–12 歲",
+ "hook": [
+  "週日早上，",
+  "一起慢下來"
+ ],
+ "hook_mark": "慢下來",
+ "hook_sub": "3 個親子一起做的放鬆小活動",
+ "hook_scene": "hook_props",
+ "hook_scene_args": {
+  "props": [
+   "pillow",
+   {
+    "type": "bubble",
+    "text": "慢慢"
+   },
+   "balloon"
+  ]
+ },
+ "games": [
+  {
+   "name": "慢動作散步",
+   "how": [
+    "在房間裡慢慢走，",
+    "看腳趾、腳跟怎麼踩。"
+   ],
+   "skill": "把注意力拉回當下",
+   "scene": "mascot_idle",
+   "scene_args": {
+    "symbol": "慢"
+   }
+  },
+  {
+   "name": "學動物走路",
+   "how": [
+    "像小貓一樣輕輕走，",
+    "像大象一樣重重踩。"
+   ],
+   "skill": "讓身體動一動再靜下來",
+   "scene": "mascot_idle",
+   "scene_args": {
+    "symbol": "象"
+   }
+  },
+  {
+   "name": "把心情畫出來",
+   "how": [
+    "心情像什麼顏色？",
+    "一起畫出來或說說看。"
+   ],
+   "skill": "認識自己的感覺",
+   "scene": "mascot_idle",
+   "scene_args": {
+    "symbol": "畫"
+   }
+  }
+ ],
+ "credit": "整理自 Greater Good",
+ "cta": [
+  "收藏起來，",
+  "這個週末玩"
+ ],
+ "cta_sub": "每天一則 1 分鐘教養筆記",
+ "cta_box": [
+  "點主頁連結加入官方 LINE",
+  "可以先免費試閱"
+ ],
+ "wordmark": "好奇腦 How Kids Know",
+ "durations": [
+  3.4,
+  5.2,
+  5.2,
+  5.2,
+  5.6
+ ]
+}
