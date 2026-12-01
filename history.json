@@ -146,6 +146,18 @@
     "note": "發文 API 回 403（code 4／2207051），但貼文實際已發出；11/23 Gina 確認、Graph API 回查"
   },
   {
+    "date": "2026-11-24",
+    "slug": "executive",
+    "tier": "3–5 歲",
+    "topic": "想幫孩子練腦力，從說話多加一個詞開始",
+    "ig_media_id": "17951159424072107",
+    "slot": "二 21:30",
+    "posted_at": "2026-11-24 21:26",
+    "source_url": "https://boldscience.org/how-to-help-a-young-child-build-executive-function/",
+    "theme": "專注、學習習慣（執行功能）",
+    "note": "當天有發，但漏記 history；12/1 依 Graph API 補記"
+  },
+  {
     "date": "2026-11-25",
     "slug": "talk",
     "tier": "6–12 歲",
