@@ -1,0 +1,74 @@
+{
+ "badge": "3–12 歲",
+ "hook": [
+  "週日在家，",
+  "一起慢下來"
+ ],
+ "hook_mark": "慢下來",
+ "hook_sub": "3 個親子一起放鬆的小活動",
+ "hook_scene": "hook_props",
+ "hook_scene_args": {
+  "props": [
+   "balloon",
+   "pillow",
+   {
+    "type": "bubble",
+    "text": "呼～"
+   }
+  ]
+ },
+ "games": [
+  {
+   "name": "企鵝呼吸",
+   "how": [
+    "吸氣時肚子鼓起來，",
+    "吐氣慢慢扁下去。"
+   ],
+   "skill": "跟著大人慢下來",
+   "scene": "balloon_breath",
+   "scene_args": {}
+  },
+  {
+   "name": "冷靜角",
+   "how": [
+    "放個玩偶或軟球，",
+    "情緒上來就去待一下。"
+   ],
+   "skill": "有個地方可以休息",
+   "scene": "mascot_idle",
+   "scene_args": {
+    "symbol": "休"
+   }
+  },
+  {
+   "name": "吹泡泡、喝口水",
+   "how": [
+    "一起吹泡泡，",
+    "或慢慢喝一口水。"
+   ],
+   "skill": "一起把心情放慢",
+   "scene": "mascot_idle",
+   "scene_args": {
+    "symbol": "○"
+   }
+  }
+ ],
+ "cta": [
+  "收藏起來，",
+  "這個週日試試"
+ ],
+ "cta_sub": "每天一則 1 分鐘教養筆記",
+ "cta_box": [
+  "點主頁連結加入官方 LINE",
+  "可以先免費試閱"
+ ],
+ "credit": "整理自 The OT Toolbox",
+ "wordmark": "好奇腦 How Kids Know",
+ "durations": [
+  3.4,
+  5.2,
+  5.2,
+  5.2,
+  5.6
+ ]
+}
