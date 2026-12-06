@@ -210,5 +210,19 @@
     "theme": "週末 10 分鐘在家小遊戲（撲克牌、骰子）",
     "note": "Gina 指定自動發：09:31 Claude 用 Graph API 發出（配樂版）；Trello sb-027 不用再手動發",
     "video": "reel-music"
+  },
+  {
+    "date": "2026-12-06",
+    "slug": "slowdown",
+    "tier": "3–12 歲",
+    "topic": "親子一起慢下來",
+    "format": "reel",
+    "ig_media_id": "17884037970651661",
+    "slot": "日 09:30（Gina 指定，表上原排 20:30）",
+    "posted_at": "2026-12-06 09:32",
+    "video": "reel-music",
+    "source_url": "https://greatergood.berkeley.edu/podcasts/item/step_away_from_anxiety",
+    "theme": "無聊的好處、親子一起放鬆",
+    "note": "Gina 指定自動發：Claude 用 Graph API 發出（配樂版）"
   }
 ]
