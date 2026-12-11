@@ -1,0 +1,76 @@
+{
+ "badge": "3–12 歲",
+ "hook": [
+  "週末在家，",
+  "10 分鐘玩記憶"
+ ],
+ "hook_mark": "玩記憶",
+ "hook_sub": "3 個不用買教具的小遊戲",
+ "hook_scene": "hook_props",
+ "hook_scene_args": {
+  "props": [
+   "cards",
+   {
+    "type": "bubble",
+    "text": "摸摸說"
+   },
+   "numbers"
+  ]
+ },
+ "games": [
+  {
+   "name": "摸摸說說",
+   "how": [
+    "摸一個圓圓的東西，",
+    "一邊說「這是圓形」。"
+   ],
+   "skill": "手摸、眼看、嘴巴說",
+   "scene": "mascot_idle",
+   "scene_args": {
+    "symbol": "摸"
+   }
+  },
+  {
+   "name": "好笑畫面",
+   "how": [
+    "難記的字詞，",
+    "編一個好笑的畫面。"
+   ],
+   "skill": "用畫面幫忙記住",
+   "scene": "mascot_idle",
+   "scene_args": {
+    "symbol": "笑"
+   }
+  },
+  {
+   "name": "口訣接龍",
+   "how": [
+    "按順序的內容，",
+    "挑關鍵字編成口訣。"
+   ],
+   "skill": "把一長串變短",
+   "scene": "mascot_idle",
+   "scene_args": {
+    "symbol": "訣"
+   }
+  }
+ ],
+ "cta": [
+  "收藏起來，",
+  "這個週末玩"
+ ],
+ "credit": "整理自 ADDitude",
+ "cta_sub": "每天一則 1 分鐘教養筆記",
+ "cta_box": [
+  "點主頁連結加入官方 LINE",
+  "可以先免費試閱"
+ ],
+ "wordmark": "好奇腦 How Kids Know",
+ "durations": [
+  3.4,
+  5.2,
+  5.2,
+  5.2,
+  5.6
+ ]
+}

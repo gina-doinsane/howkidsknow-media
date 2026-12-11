@@ -1,0 +1,77 @@
+{
+ "badge": "3–12 歲",
+ "hook": [
+  "週日在家，",
+  "一起穩下來"
+ ],
+ "hook_mark": "穩下來",
+ "hook_sub": "3 個親子一起放鬆的小活動",
+ "hook_scene": "hook_props",
+ "hook_scene_args": {
+  "props": [
+   "pillow",
+   "balloon",
+   {
+    "type": "bubble",
+    "text": "呼～"
+   }
+  ]
+ },
+ "games": [
+  {
+   "name": "大熊走路",
+   "how": [
+    "像大熊一樣走路，",
+    "手腳都用力。"
+   ],
+   "skill": "把力氣用出來",
+   "scene": "mascot_idle",
+   "scene_args": {
+    "symbol": "熊"
+   }
+  },
+  {
+   "name": "毯子小春捲",
+   "how": [
+    "用毯子輕輕捲起來，",
+    "臉露出來。"
+   ],
+   "skill": "被抱緊的安心感",
+   "scene": "pillow_squeeze",
+   "scene_args": {
+    "count": 10,
+    "unit": "秒"
+   }
+  },
+  {
+   "name": "推牆、搬書",
+   "how": [
+    "用力推牆，",
+    "或搬幾本書去書架。"
+   ],
+   "skill": "用力後身體放鬆",
+   "scene": "mascot_idle",
+   "scene_args": {
+    "symbol": "推"
+   }
+  }
+ ],
+ "cta": [
+  "收藏起來，",
+  "這個週日試試"
+ ],
+ "credit": "整理自 The OT Toolbox",
+ "cta_sub": "每天一則 1 分鐘教養筆記",
+ "cta_box": [
+  "點主頁連結加入官方 LINE",
+  "可以先免費試閱"
+ ],
+ "wordmark": "好奇腦 How Kids Know",
+ "durations": [
+  3.4,
+  5.2,
+  5.2,
+  5.2,
+  5.6
+ ]
+}
